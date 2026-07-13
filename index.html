@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; img-src 'self' data:; style-src 'self'; script-src 'self'">
+  <title>智能选品系统 · 安全入口</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="shell" aria-labelledby="page-title">
+    <section class="card">
+      <div class="mark" aria-hidden="true">选</div>
+      <p class="eyebrow">SECURE ENTRY</p>
+      <h1 id="page-title">智能选品系统</h1>
+      <p class="intro">这是系统的固定公共入口。页面会转到当前在线的安全服务地址。</p>
+
+      <div class="status" id="status" role="status" aria-live="polite">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span id="status-text">正在读取入口配置…</span>
+      </div>
+
+      <div class="actions">
+        <a class="primary" id="open-portal" href="#" aria-disabled="true">打开系统</a>
+        <button class="secondary" id="cancel-redirect" type="button" hidden>留在此页</button>
+      </div>
+
+      <p class="countdown" id="countdown" hidden></p>
+      <p class="privacy">入口代码可以公开审阅；产品、报告、任务状态与分析数据只保存在受保护的服务端，不放入 GitHub Pages。</p>
+    </section>
+  </main>
+</body>
+</html>
