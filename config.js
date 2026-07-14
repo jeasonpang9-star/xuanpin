@@ -4,6 +4,6 @@
  */
 window.XUANPIN_PUBLIC_CONFIG = Object.freeze({
   portalUrl: "https://xuanpin-mac.tail988490.ts.net/",
-  autoRedirectSeconds: 3,
+  autoRedirectSeconds: 0,
   allowedHostSuffixes: [".ts.net"]
 });
